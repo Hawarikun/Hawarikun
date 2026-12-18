@@ -24,7 +24,6 @@ Saya suka membangun produk digital yang cepat, bermanfaat, dan mudah digunakan. 
 | [rancag](https://github.com/Hawarikun/rancag) | Proyek berbasis TypeScript/JavaScript |
 | [shortly-link](https://github.com/Hawarikun/shortly-link) | Pemendek tautan dengan live demo di Vercel |
 | [widjaya-adventure-v2](https://github.com/Hawarikun/widjaya-adventure-v2) | Website adventure berbasis TypeScript |
-| [Nexora-AI](https://github.com/Hawarikun/Nexora-AI) | Eksplorasi aplikasi berbasis AI |
 | [Montrack](https://github.com/Hawarikun/Montrack---Expense-Tracker) | Aplikasi pelacak pengeluaran dengan Flutter/Dart |
 
 ## GitHub Stats
